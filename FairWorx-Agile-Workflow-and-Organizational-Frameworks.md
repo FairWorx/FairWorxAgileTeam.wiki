@@ -1,6 +1,4 @@
-[Home](https://github.com/FairWorx/FairWorxAgileTeam/wiki)  
-
-[FairWorx Agile Workflow and Organizational Frameworks](https://github.com/FairWorx/FairWorxAgileTeam/wiki/FairWorx-Agile-Workflow-and-Organizational-Frameworks)  
+# Table of Contents
 
 [Introduction](https://github.com/FairWorx/FairWorxAgileTeam/wiki/Introduction)  
 
