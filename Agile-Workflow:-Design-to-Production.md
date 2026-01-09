@@ -56,9 +56,13 @@
 > *Key Agile Principles in this Flow*
 > 
 > **Continuous Collaboration:** Daily syncs, shared tools (Jira, Figma, GitHub).
+>
 > **Incremental Delivery:** Small, shippable increments each sprint.
+>
 > **Shift-Left Testing:** QA involvement starts early in design/planning.
+>
 > **Cross-Functionality:** Team shares ownership of quality and delivery.
+>
 > **Feedback Loops:** Regular reviews, retrospectives, and adaption.
 
   
