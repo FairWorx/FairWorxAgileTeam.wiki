@@ -1,6 +1,4 @@
 
-# **Introduction**
-
 This document provides a comprehensive overview of the modern **Agile Workflow, from initial product design through to production and continuous improvement.** It is structured to help product and engineering teams understand their respective roles, the end-to-end delivery process, and the organizational frameworks that support high-velocity, high-quality development.
 
 The goal of this document is to serve as a shared resource, promoting a clear, consistent understanding of process, structure, and continuous adaptation across the entire organization.
