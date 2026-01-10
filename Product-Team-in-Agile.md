@@ -31,11 +31,11 @@ In Agile, the Product Team is a cross-functional group responsible for discoveri
 #### Product Owner (PO)
 * Primary role: Value maximizer and single point of accountability for what gets built
 * Key activities:
-* Owns and prioritizes the Product Backlog
-* Defines acceptance criteria
-* Accepts/rejects work results
-* Represents customer/stakeholder interests
-* Must have: Authority to make product decisions
+	* Owns and prioritizes the Product Backlog
+	* Defines acceptance criteria
+	* Accepts/rejects work results
+	* Represents customer/stakeholder interests
+	* Must have: Authority to make product decisions
 #### Product Manager (PM)
 * Focus: Market success and business outcomes
 * Key activities:
