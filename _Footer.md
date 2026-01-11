@@ -1,1 +1,1 @@
-FairWorx Cooperative (c) 2026
+FairWorx Cooperative, 2026
